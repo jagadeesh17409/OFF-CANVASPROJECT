@@ -1,0 +1,59 @@
+
+/* ===== Card Styles ===== */
+.segment-card {
+  background: #1e1e2f; /* Dark navy card */
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.segment-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 24px rgba(13, 110, 253, 0.35); /* Blue glow */
+}
+
+.card-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.card-text {
+  color: #ced4da; /* Light gray */
+}
+
+/* Muted placeholder text */
+.text-muted {
+  color: #adb5bd !important;
+  font-style: italic;
+}
+
+/* ===== Buttons inside cards ===== */
+.d-flex .btn {
+  border-radius: 6px;
+  padding: 5px 14px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+/* Info button (Edit) */
+.btn-info {
+  background-color: #0dcaf0;
+  border: none;
+  color: #000;
+}
+
+.btn-info:hover {
+  background-color: #31d2f2;
+}
+
+/* Danger button (Delete) */
+.btn-danger {
+  background-color: #dc3545;
+  border: none;
+}
+
+.btn-danger:hover {
+  background-color: #bb2d3b;
+}

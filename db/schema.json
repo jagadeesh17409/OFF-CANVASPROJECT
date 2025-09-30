@@ -1,0 +1,196 @@
+{
+  "segments": [
+    {
+      "id": "0e5e",
+      "segment_name": "seg1",
+      "schema": [
+        {
+          "first_name": "Jagadeesh"
+        },
+        {
+          "last_name": "Jayy"
+        },
+        {
+          "gender": "Male"
+        },
+        {
+          "age": "21"
+        },
+        {
+          "account_name": "Excelr"
+        },
+        {
+          "city": "Hyderabad"
+        },
+        {
+          "state": "Telangana"
+        }
+      ]
+    },
+    {
+      "id": "67e9",
+      "segment_name": "seg2",
+      "schema": [
+        {
+          "first_name": "Ashok"
+        },
+        {
+          "last_name": "konisi"
+        },
+        {
+          "gender": "male"
+        }
+      ]
+    },
+    {
+      "id": "b2ae",
+      "segment_name": "seg3",
+      "schema": [
+        {
+          "first_name": "Venkat"
+        },
+        {
+          "last_name": "Har"
+        },
+        {
+          "gender": "male"
+        }
+      ]
+    },
+    {
+      "id": "c739",
+      "segment_name": "seg4",
+      "schema": [
+        {
+          "first_name": "jagafsfdt"
+        },
+        {
+          "last_name": "bdjknfkjfn"
+        },
+        {
+          "gender": "male"
+        },
+        {
+          "age": "22"
+        },
+        {
+          "account_name": "dbkvjk"
+        },
+        {
+          "city": "jndjkndjk"
+        },
+        {
+          "state": "ncckjck"
+        }
+      ]
+    },
+    {
+      "id": "4873",
+      "segment_name": "seg5",
+      "schema": [
+        {
+          "first_name": "raju"
+        },
+        {
+          "last_name": "venkat"
+        },
+        {
+          "gender": "male"
+        }
+      ]
+    },
+    {
+      "id": "a6bc",
+      "segment_name": "seg7",
+      "schema": [
+        {
+          "first_name": "rajesh"
+        },
+        {
+          "last_name": "veklskjdb"
+        },
+        {
+          "account_name": "nvv"
+        }
+      ]
+    },
+    {
+      "id": "d2b6",
+      "segment_name": "seg8",
+      "schema": [
+        {
+          "first_name": "gvjv"
+        },
+        {
+          "last_name": "gh"
+        },
+        {
+          "gender": "22"
+        },
+        {
+          "account_name": "eeee"
+        }
+      ]
+    },
+    {
+      "id": "968c",
+      "segment_name": "seg77",
+      "schema": [
+        {
+          "account_name": "bkb"
+        },
+        {
+          "last_name": " b n"
+        }
+      ]
+    },
+    {
+      "id": "89d9",
+      "segment_name": "seg54",
+      "schema": [
+        {
+          "first_name": "ndcjk"
+        }
+      ]
+    },
+    {
+      "id": "07fb",
+      "segment_name": "seg53",
+      "schema": [
+        {
+          "state": "hydd"
+        }
+      ]
+    },
+    {
+      "id": "d0e0",
+      "segment_name": "seg1.1",
+      "schema": [
+        {
+          "first_name": "vdfhfifh"
+        }
+      ]
+    },
+    {
+      "id": "1b33",
+      "segment_name": "seg1.2",
+      "schema": [
+        {
+          "last_name": "hgeugf"
+        },
+        {
+          "gender": "male"
+        }
+      ]
+    },
+    {
+      "id": "44ff",
+      "segment_name": "sg33",
+      "schema": [
+        {
+          "age": "21"
+        }
+      ]
+    }
+  ]
+}
